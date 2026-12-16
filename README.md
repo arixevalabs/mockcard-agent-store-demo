@@ -11,7 +11,7 @@ fictional product, the **Aster steel water bottle, $24.00**:
 The two parts are independent. Only the fictional product brief goes to KLING AI. MockCard works with
 test outcomes and test events only, so no real payment, card or customer data is involved anywhere.
 
-This repo is the finished result. `public/product.png` is a placeholder until you run Part 1.
+This repo is the finished result. `public/product.png` was generated with KLING AI from the sample brief in Part 1.
 
 Author: Arixeva Labs <hello@arixevalabs.com> · [mockcard.io](https://www.mockcard.io) · MIT
 
